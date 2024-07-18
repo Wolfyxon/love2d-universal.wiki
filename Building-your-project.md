@@ -11,6 +11,10 @@ make linux
 ```
 make win64
 ```
+## x86_32 (32 bit)
+```
+make win32
+```
 
 ## For Nintendo 3DS
 3DSX (Runnable with the **Homebrew launcher**)
