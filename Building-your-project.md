@@ -1,4 +1,4 @@
-Please read the [installing required software](https://github.com/Wolfyxon/love2d-universal/wiki/Installing-required-software) page first.
+Make sure to read the [installing required software](https://github.com/Wolfyxon/love2d-universal/wiki/Installing-required-software) page first.
 
 ## For Linux (AppImage)
 Currently LOVE only supports the x86_64 architecture on Linux.
