@@ -25,7 +25,7 @@ You need to install the `3dstools` package from **DevkitPRO** which contains `3d
 Please follow the instructions at: https://devkitpro.org/wiki/Getting_Started
 
 ## cURL
-`curl` is most likely already installed on your distro. Tt's required for downloading dependencies.
+`curl` is most likely already installed on your distro. It's required for downloading dependencies.
 
 ## unzip and tar
 `unzip` and `tar` are required for extracting files from downloaded archives.
